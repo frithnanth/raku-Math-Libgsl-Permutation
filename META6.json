@@ -30,7 +30,7 @@
   "resources": [
     "libraries/gslhelper"
   ],
-  "source-url": "git://github.com/frithnanth/raku-Math-Libgsl-Permutation.git",
+  "source-url": "https://github.com/frithnanth/raku-Math-Libgsl-Permutation.git",
   "tags": [
     "math",
     "nativecall"

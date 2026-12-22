@@ -1,6 +1,7 @@
 Revision history for Math-Libgsl-Permutation
 
 {{$NEXT}}
+    - Add support for MacOS
 
 0.1.1  2024-02-05T11:29:49Z
     - Drop the obsolete .absolute call :-)
