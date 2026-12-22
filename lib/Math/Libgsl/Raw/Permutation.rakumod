@@ -15,11 +15,12 @@ use Math::Libgsl::Raw::Matrix::UInt8;
 use Math::Libgsl::Raw::Matrix::Complex32;
 use Math::Libgsl::Raw::Matrix::Complex64;
 use NativeCall;
+use Math::Libgsl::Constants;
 
 constant GSLHELPER = %?RESOURCES<libraries/gslhelper>;
 
 sub LIB {
-  run('/sbin/ldconfig', '-p', :chomp, :out).out.slurp(:close).split("\n").grep(/^ \s+ libgsl\.so\. \d+ /).sort.head.comb(/\S+/).head;
+	$DYLIB-LOC
 }
 
 class gsl_permutation is repr('CStruct') is export {
